@@ -2,4 +2,3 @@
 
 ***
 
-<a href="https://imgur.com/qOEIggV"><img src="https://i.imgur.com/qOEIggV.mp4" title="source: imgur.com" /></a>
