@@ -1,4 +1,5 @@
-# O Projeto 
+O Projeto 
+# O serviço de assitencia técnica em casa surgiu pensando principalmente em idosos e pessoas com pouca familiaridade à computadores. Este serviço vem para sanar a necessidade de ajudar esse publico menos aplicado em informática.
 
 ***
 
