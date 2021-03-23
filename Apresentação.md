@@ -1,4 +1,4 @@
-<a href="https://imgur.com/grBbroa"><img src="https://imgur.com/grBbroa" title="source: imgur.com" /></a>
+<a href="https://imgur.com/grBbroa"><img src="https://i.imgur.com/grBbroa.png" title="source: imgur.com" /></a>
 
 ***
 
