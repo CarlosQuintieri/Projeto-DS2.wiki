@@ -1,6 +1,7 @@
 <a href="https://imgur.com/a/LLJcVGr"><img src="https://imgur.com/jSIBKp5.png" title="source: imgur.com" /></a>
 
 ***
+Diagrama Máquina de estado
 <a href="//imgur.com/a/7cTfyBm"></a><img src="https://imgur.com/F0DjEkt.png"/></a>
 
 ***
