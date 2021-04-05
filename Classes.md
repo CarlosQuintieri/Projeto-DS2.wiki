@@ -8,7 +8,10 @@
 
 # Utente
 ### Nome: String
-### Avaliação: double
+### cpf: String 
+### codCliente: double
+### endereço: String
+### telefone: double
 
 ***
 
