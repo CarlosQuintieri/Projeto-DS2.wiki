@@ -1,10 +1,12 @@
+## Diagrama de atividade
 <a href="https://imgur.com/a/LLJcVGr"><img src="https://imgur.com/jSIBKp5.png" title="source: imgur.com" /></a>
 
 ***
-Diagrama Máquina de estado
+## Diagrama Máquina de estado
 <a href="//imgur.com/a/7cTfyBm"></a><img src="https://imgur.com/F0DjEkt.png"/></a>
 
 ***
+## Diagrama de dominio
 <a href="//imgur.com/a/MMXttwJ"></a><img src="https://imgur.com/Mk47FT0.png"/></a>
 
 ## Situação hipotética
