@@ -3,6 +3,7 @@
 ### Nome: String
 ### Especialidade: String
 ### Avaliação: double
+### ID_funcionario: long
 
 ***
 
