@@ -10,7 +10,7 @@
 # Utente
 ### Nome: String
 ### cpf: String 
-### codCliente: double
+### ID_cliente: long
 ### endereço: String
 ### telefone: double
 
