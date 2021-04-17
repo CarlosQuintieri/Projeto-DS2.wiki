@@ -1,0 +1,2 @@
+# Video de apresentação do protótipo
+### neste video temos uma breve explicação desde o conceito do aplicativo até seu objetivo. O video tem como intuito apresentar as funcionalidade idealizadas para o produto final.
