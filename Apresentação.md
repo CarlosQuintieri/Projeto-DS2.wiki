@@ -7,7 +7,7 @@
 
 ***
 ## Diagrama de dominio
-<a href="//imgur.com/a/yebtYcq"></a><img src="https://imgur.com/sEvMAvt.png"/></a>
+<a href="//imgur.com/a/yebtYcq"></a><img src="//s.imgur.com/min/embed.js"/></a>
 
 ***
 ## Diagrama de casos de uso
