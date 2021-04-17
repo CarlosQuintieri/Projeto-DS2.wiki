@@ -3,19 +3,28 @@
 ### Nome: String
 ### Especialidade: String
 ### Avaliação: double
-### ID_funcionario: long
+### CPF: String
+### Endereço: String
 
 ***
 
 # Utente
 ### Nome: String
-### cpf: String 
-### ID_cliente: long
-### endereço: String
-### telefone: double
+### CPF: String 
+### Endereço: String
+### Telefone: double
 
 ***
-
+# Pagamento
+### Id_Pagamento: long
+### tipoPagamento: String
+### data: date
+***
+# Pedido
+### id_Pedido: long
+### Descrição: String
+### Preço: double
+***
 # Lugar
 ### Endereço: String
 ### Complemento: String
