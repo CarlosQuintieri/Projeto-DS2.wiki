@@ -25,7 +25,5 @@
 ### Descrição: String
 ### Preço: double
 ***
-# Lugar
-### Endereço: String
-### Complemento: String
+
 
