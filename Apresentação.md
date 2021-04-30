@@ -1,20 +1,20 @@
-## Diagrama de atividade
+## Diagrama de atividade 1.0
 <a href="https://imgur.com/a/LLJcVGr"><img src="https://imgur.com/jSIBKp5.png" title="source: imgur.com" /></a>
 
 ***
-## Diagrama Máquina de estado
+## Diagrama Máquina de estado 1.0
 <a href="//imgur.com/a/7cTfyBm"></a><img src="https://imgur.com/F0DjEkt.png"/></a>
 
 ***
-## Diagrama de dominio
+## Diagrama de dominio 1.0
 <a href="//imgur.com/a/yebtYcq"></a><img src="https://imgur.com/sEvMAvt.png"/></a>
 
 ***
-## Diagrama de casos de uso
+## Diagrama de casos de uso 1.0
 <a href="//imgur.com/a/ZsYu8Av"></a><img src="https://imgur.com/ApCUmjx.jpeg"/></a>
 
 ***
-## Diagrama de sequencia
+## Diagrama de sequencia 1.0
 <a href="//imgur.com/a/cL55DZV"></a><img src="https://imgur.com/AHoaLrU.png"/></a>
 
 
