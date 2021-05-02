@@ -12,3 +12,12 @@
 <a href="https://imgur.com/a/wBF2zGA"><img src="https://imgur.com/JBi19Nb.png" title="source: imgur.com" /></a>
 
 ***
+
+## Diagrama de sequencia 2.0
+Solicitante:
+<a href="https://imgur.com/a/VavH1Xn"><img src="https://imgur.com/nUswsxA.png" title="source: imgur.com" /></a>
+<p></p>
+Provedor: 
+<a href="https://imgur.com/a/5MBRbcw"><img src="https://imgur.com/Q7bAQNZ.png" title="source: imgur.com" /></a>
+
+
