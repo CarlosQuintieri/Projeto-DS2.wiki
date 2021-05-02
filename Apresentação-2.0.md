@@ -25,6 +25,6 @@ Provedor:
 ***
 
 ### Video explicativo 
-<a href="https://www.youtube.com/watch?v=aHR2qtxu-_M&ab_channel=Carlinhos"></a>
+<a href="https://youtu.be/aHR2qtxu-_M"></a>
 
 
