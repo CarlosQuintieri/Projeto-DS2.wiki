@@ -24,6 +24,6 @@ Provedor:
 
 ***
 
-### Video explicativo <a href="https://youtu.be/4uhGCNk8oOQ"></a><img src="https://imgur.com/YAK0Obw.png" title="source: imgur.com" /></a>
+### Video explicativo <a href="https://youtu.be/4uhGCNk8oOQ"><img src="https://i.imgur.com/KQrxFzI.png" title="source: imgur.com" /></a>
 
 
