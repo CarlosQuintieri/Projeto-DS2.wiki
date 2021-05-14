@@ -13,8 +13,8 @@
 
 ***
 
-## Cancela Pedido: 
+## Provedor - Cancela Pedido: 
 <a href="https://imgur.com/a/HC0uiwf"><img src="https://imgur.com/Mt70TD8.png" title="source: imgur.com" /></a>
-### Classe de projeto "Cancela Pedido"
+### Classe de projeto "Provedor - Cancela Pedido"
 <a href="https://imgur.com/a/PTkebMR"><img src="https://imgur.com/DktZG3u.png" title="source: imgur.com" /></a>
 ***
