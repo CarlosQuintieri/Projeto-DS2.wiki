@@ -26,10 +26,17 @@
 ***
 
 ## Diagrama de Casos de uso - Atendimento 2.0
+<a href="https://imgur.com/a/oy7wjVp"><img src="https://imgur.com/esCEBXL.png" title="source: imgur.com" /></a>
+
+***
+
+## Diagrama de Casos de uso - Avaliação 2.0
 <a href="https://imgur.com/a/Jped00M"><img src="https://imgur.com/asMNFNH.png" title="source: imgur.com" /></a>
 
 ***
 
+## Diagrama de Casos de uso - Pagamento 2.0
+<a href="https://imgur.com/a/yKztNK3"><img src="https://imgur.com/bQ0EZLA" title="source: imgur.com" /></a>
 
 ***
 
