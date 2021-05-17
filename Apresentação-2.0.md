@@ -36,7 +36,7 @@
 ***
 
 ## Diagrama de Casos de uso - Pagamento 2.0
-<a href="https://imgur.com/a/yKztNK3"><img src="https://imgur.com/bQ0EZLA" title="source: imgur.com" /></a>
+<a href="https://imgur.com/a/yKztNK3"><img src="https://imgur.com/bQ0EZLA.png" title="source: imgur.com" /></a>
 
 ***
 
