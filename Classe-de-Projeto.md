@@ -30,3 +30,8 @@
 ### Classe de projeto "Solicitante - Pagamento"
 <a href="https://imgur.com/a/LVELqzn"><img src="https://imgur.com/yS2EvZM.png" title="source: imgur.com" /></a>
 ***
+## Provedor - Pagamento: 
+<a href="https://imgur.com/a/ZT930x0"><img src="https://imgur.com/FSuGA3g.png" title="source: imgur.com" /></a>
+### Classe de projeto "Provedor - Pagamento"
+<a href="https://imgur.com/a/2IbqXEP"><img src="https://imgur.com/ko6AhQI.png" title="source: imgur.com" /></a>
+***
