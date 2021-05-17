@@ -25,3 +25,8 @@
 ### Classe de projeto "Provedor - Cancela Pedido"
 <a href="https://imgur.com/a/zW95GhX"><img src="https://imgur.com/RzwLp5b.png" title="source: imgur.com" /></a>
 ***
+## Solicitante - Pagamento: 
+<a href="https://imgur.com/a/8rEtgEA"><img src="https://imgur.com/y6E5Jrb.png" title="source: imgur.com" /></a>
+### Classe de projeto "Solicitante - Pagamento"
+<a href="https://imgur.com/a/LVELqzn"><img src="https://imgur.com/yS2EvZM.png" title="source: imgur.com" /></a>
+***
