@@ -15,6 +15,24 @@
 
 ***
 
+## Diagrama de Casos de uso - Cancelamento(Provedor) 2.0
+<a href="https://imgur.com/a/xvY9zDT"><img src="https://imgur.com/OG21fqz.png" title="source: imgur.com" /></a>
+
+***
+
+## Diagrama de Casos de uso - Cancelamento(Cliente) 2.0
+<a href="https://imgur.com/a/CiD9RiR"><img src="https://imgur.com/1pQsx4s.png" title="source: imgur.com" /></a>
+
+***
+
+## Diagrama de Casos de uso - Atendimento 2.0
+<a href="https://imgur.com/a/Jped00M"><img src="https://imgur.com/asMNFNH.png" title="source: imgur.com" /></a>
+
+***
+
+
+***
+
 ## Diagrama de sequencia 2.0
 Solicitante - Solicita Pedido:
 <a href="https://imgur.com/a/VavH1Xn"><img src="https://imgur.com/nUswsxA.png" title="source: imgur.com" /></a>
