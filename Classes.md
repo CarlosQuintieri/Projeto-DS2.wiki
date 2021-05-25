@@ -10,7 +10,7 @@
 
 # Agente
 ### Nome: String
-### CPF: String 
+### CPF: Int
 ### Endereço: String
 ### Telefone: double
 
