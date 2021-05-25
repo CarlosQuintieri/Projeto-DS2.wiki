@@ -3,7 +3,7 @@
 ### Nome: String
 ### Especialidade: String
 ### Avaliação: double
-### CPF: String
+### CPF: Int
 ### Endereço: String
 
 ***
