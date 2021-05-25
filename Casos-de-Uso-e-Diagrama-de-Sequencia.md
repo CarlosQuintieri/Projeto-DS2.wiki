@@ -1,5 +1,5 @@
 ## Diagrama de Casos de uso
-<a href="https://imgur.com/a/lWeCzjN"><img src="https://imgur.com/ZIklkBS.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/a/EpbKbx1"><img src="https://imgur.com/8BuaXWV.png" title="source: imgur.com" /></a>
 ## Diagrama de Sequencia - Pedido
 <a href="https://imgur.com/a/kbuBGoV"><img src="https://imgur.com/VrdiVEf.png" title="source: imgur.com" /></a>
 ## Diagrama de Sequencia - Avaliação
