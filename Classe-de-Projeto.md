@@ -1,6 +1,6 @@
 # Diagrama de sequencia GRASP
 ## Solicitante - Solicita Pedido: 
-<a href="https://imgur.com/a/bvEN9uE"><img src="https://imgur.com/UpwdYsO.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/a/Fa5hj77"><img src="https://imgur.com/Y30LWNJ.png" title="source: imgur.com" /></a>
 ### Classe de projeto "Solicitante - Solicita Pedido"
 <a href="https://imgur.com/a/D7UCvbY"><img src="https://imgur.com/i1QAqBQ.png" title="source: imgur.com" /></a>
 
