@@ -2,6 +2,7 @@
 ## Solicitante - Solicita Pedido: 
 <a href="https://imgur.com/a/X2KImoB"><img src="https://imgur.com/7PBkocX.png" title="source: imgur.com" /></a>
 ### Classe de projeto "Solicitante - Solicita Pedido"
+<a href="https://imgur.com/a/qh4U5Bf"><img src="https://imgur.com/YkZXaIB.png" title="source: imgur.com" /></a>
 <a href="https://imgur.com/a/D7UCvbY"><img src="https://imgur.com/i1QAqBQ.png" title="source: imgur.com" /></a>
 
 ***
@@ -9,7 +10,7 @@
 ## Provedor - Solicita Pedido: 
 <a href="https://imgur.com/a/xJ0sNug"><img src="https://imgur.com/tT0qy0s.png" title="source: imgur.com" /></a>
 ### Classe de projeto "Provedor - Solicita Pedido"
-<a href="https://imgur.com/a/qh4U5Bf"><img src="https://imgur.com/YkZXaIB.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/a/D7UCvbY"><img src="https://imgur.com/i1QAqBQ.png" title="source: imgur.com" /></a>
 
 ***
 
