@@ -14,7 +14,7 @@
 ***
 
 ## Solicitante - Cancela Pedido: 
-<a href="https://imgur.com/a/QovP5NN"><img src="https://imgur.com/Xo6geL9.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/a/Z6AKZI2"><img src="https://imgur.com/fg2CwVG.png" title="source: imgur.com" /></a>
 ### Classe de projeto "Solicitante - Cancela Pedido"
 <a href="https://imgur.com/a/PTkebMR"><img src="https://imgur.com/DktZG3u.png" title="source: imgur.com" /></a>
 
