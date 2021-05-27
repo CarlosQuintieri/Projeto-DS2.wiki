@@ -1,3 +1,6 @@
+### Nivel de classe "Cliente - Solicita Pedido"
+<a href="https://imgur.com/a/EljK4On"><img src="https://imgur.com/PtY6GFK.png" title="source: imgur.com" /></a>
+***
 ### Nivel de classe "Provedor - Solicita Pedido"
 <a href="https://imgur.com/a/106CrD4"><img src="https://imgur.com/KdVJS8c.png" title="source: imgur.com" /></a>
 ***
